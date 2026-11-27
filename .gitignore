@@ -1,0 +1,15 @@
+# 构建产物
+/dist/
+/build/
+
+# 用户级配置
+*.user
+*.suo
+.vs/
+
+# 运行时日志与下载缓存（不在仓库内，但防止误提交）
+*.log
+
+# 操作系统杂项
+Thumbs.db
+desktop.ini
